@@ -1,0 +1,2 @@
+@model OliveOil
+<h1>Delete Product</h1><section><p>Are you sure you want to delete @Model.Name?</p><form asp-action="Delete" asp-route-id="@Model.Id" method="post"><button class="red" type="submit">Delete Product</button> <a asp-action="Index">Cancel</a></form></section>
